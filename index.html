@@ -1,10 +1,13 @@
-<html lang="es"><head>
+<!DOCTYPE html>
+<html lang="es">
+<head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hasta Siempre ❤️</title>
     <style>
         body {
             margin: 0;
-            padding: 0;
+            padding: 16px;
             font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
             background: linear-gradient(135deg, #ff9a9e, #fad0c4);
             min-height: 100vh;
@@ -16,9 +19,9 @@
         .card {
             background: rgba(255, 255, 255, 0.9);
             max-width: 450px;
-            width: 90%;
+            width: 100%;
             border-radius: 20px;
-            padding: 25px 30px;
+            padding: 24px 20px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.15);
             text-align: center;
             position: relative;
@@ -26,7 +29,7 @@
         }
 
         h1 {
-            font-size: 2rem;
+            font-size: 1.8rem;
             margin-bottom: 10px;
         }
 
@@ -98,25 +101,38 @@
             font-size: 0.7rem;
             opacity: 0.6;
         }
+
+        /* Ajustes extra para pantallas muy pequeñas */
+        @media (max-width: 480px) {
+            .card {
+                padding: 20px 16px;
+            }
+
+            h1 {
+                font-size: 1.6rem;
+            }
+
+            p {
+                font-size: 0.95rem;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
     </style>
 </head>
 <body>
     <div class="card">
-        <div class="hearts" id="hearts"><div class="heart" style="left: 35.7596%; animation-duration: 6.64515s;">❤</div><div class="heart" style="left: 98.692%; animation-duration: 4.92915s;">❤</div><div class="heart" style="left: 82.5331%; animation-duration: 5.87773s;">❤</div><div class="heart" style="left: 50.4913%; animation-duration: 4.41219s;">❤</div><div class="heart" style="left: 83.7457%; animation-duration: 5.91633s;">❤</div><div class="heart" style="left: 10.0716%; animation-duration: 6.27304s;">❤</div><div class="heart" style="left: 20.8942%; animation-duration: 6.46952s;">❤</div><div class="heart" style="left: 44.01%; animation-duration: 6.42108s;">❤</div><div class="heart" style="left: 87.8639%; animation-duration: 5.39226s;">❤</div></div>
+        <div class="hearts" id="hearts"></div>
 
-        <h1> <span>❤️</span><br>
-        M&amp;J
-        </h1>
+        <h1><span>❤️</span><br>M&amp;J</h1>
 
-        <p>
-            Solo quería recordarte algo mi amor
-        </p>
+        <p>Solo quería recordarte algo mi amor</p>
 
-        <p>
-            <strong>
-                Eres la mejor parte de mis días, incluso cuando no estamos juntosh
-            </strong>
-        </p>
+        <p><strong>
+            Eres la mejor parte de mis días, incluso cuando no estamos juntosh
+        </strong></p>
 
         <p>
             Gracias por tu amor, tu paciencia, tus mensajitos, tus abrazos y tus besos
@@ -125,7 +141,7 @@
 
         <p class="firma">
             Con mucho amor,<br>
-            <strong>Joshe </strong>
+            <strong>Joshe</strong>
         </p>
 
         <button class="btn" onclick="mostrarMensaje()">
@@ -164,7 +180,5 @@
             mensaje.style.display = "block";
         }
     </script>
-
-
-
-</body></html>
+</body>
+</html>
